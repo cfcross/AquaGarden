@@ -1,0 +1,191 @@
+{
+  "date": "2026-11-03",
+  "repositories": {
+    "aaslihanyildirim/GenYOLO-Leaf": "94c1c20ef677d2ee4a725f7eaf63f29f8a8483b6",
+    "yohmori/Fish-Detector": "199e3109861925e7fae5532d50eaf6121092189c",
+    "NirAharon/BoT-SORT": "251985436d6712aaf682aaaf5f71edb4987224bd"
+  },
+  "environment": {
+    "python": "3.11.16 (main, Aug 27 2026, 14:44:21) [GCC 14.3.0]",
+    "python_executable": "/home/ljc/miniconda3/envs/uav/bin/python",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "GPU": "NVIDIA GeForce RTX 5060 Laptop GPU, 8151 MiB",
+    "driver": "595.84",
+    "packages": {
+      "torch": "2.14.0",
+      "torchvision": "0.29.1+cu130",
+      "ultralytics": "8.4.194",
+      "numpy": "2.4.6",
+      "opencv-python": "5.0.0.93",
+      "scipy": "1.17.1",
+      "matplotlib": "3.11.2",
+      "lap": "0.5.12"
+    },
+    "dependency_note": "lap不在原uav环境，保留一份项目内最小运行组件；未修改项目外环境"
+  },
+  "assets": {
+    "genyolo_leaf_nano": {
+      "url": "https://github.com/aaslihanyildirim/GenYOLO-Leaf/releases/download/shared_best_models/genyolo_leaf_yolov11n.pt",
+      "bytes": 6039773,
+      "sha256": "5541af7a4eb476b76d08e82756bb9db03160faf06436ea7581381dbbf3fea6ec",
+      "kind": "weights",
+      "filename": "genyolo_leaf_yolov11n.pt",
+      "local_status": "未保留，需使用时显式下载",
+      "architecture": "YOLO11n-seg",
+      "classes": {
+        "0": "Leaf"
+      }
+    },
+    "fish_yolov8n": {
+      "url": "https://raw.githubusercontent.com/yohmori/Fish-Detector/199e3109861925e7fae5532d50eaf6121092189c/runs/detect/train9_987_img--val_333_img_240epochs/weights/best.pt",
+      "bytes": 6243182,
+      "sha256": "457b4832c4edf3031c8209c9d6d9371b5eddd694c4a3aa306de2134777b5d278",
+      "kind": "weights",
+      "filename": "fish_yolov8n.pt",
+      "local_status": "未保留，需使用时显式下载",
+      "architecture": "YOLOv8n",
+      "classes": {
+        "0": "Neon tetra",
+        "1": "Siamese Flying Fox",
+        "2": "Ember Tetra",
+        "3": "African Lampeye",
+        "4": "Rummy Nose Tetra"
+      },
+      "purpose": "公开演示权重，后续自采微调替换"
+    },
+    "leaf_0": {
+      "url": "https://raw.githubusercontent.com/aaslihanyildirim/GenYOLO-Leaf/94c1c20ef677d2ee4a725f7eaf63f29f8a8483b6/examples/00d6e742-756c-4f99-96b6-4f47730ef944.jpg",
+      "bytes": 411215,
+      "sha256": "2a27d31893c90790dc28194ba2c53a39bebc2165b3560566b9894314ebf1c858",
+      "kind": "sample",
+      "filename": "leaf_0.jpg",
+      "local_status": "未保留，需使用时显式下载"
+    },
+    "leaf_1": {
+      "url": "https://raw.githubusercontent.com/aaslihanyildirim/GenYOLO-Leaf/94c1c20ef677d2ee4a725f7eaf63f29f8a8483b6/examples/0bc33d71-f7b7-491a-919b-97026420060b.jpeg",
+      "bytes": 592539,
+      "sha256": "c05ebea7fe673d26d29424ce03b0c4e028dec935c40ad3b3041d13007cf11c8d",
+      "kind": "sample",
+      "filename": "leaf_1.jpg",
+      "local_status": "未保留，需使用时显式下载"
+    },
+    "leaf_2": {
+      "url": "https://raw.githubusercontent.com/aaslihanyildirim/GenYOLO-Leaf/94c1c20ef677d2ee4a725f7eaf63f29f8a8483b6/examples/cjvnxa4wep8as0866zqd41859.jpeg",
+      "bytes": 176708,
+      "sha256": "fabf1f9c9224774f8c49bd52250ab7176bfc98edd9ff3e161656fc069325d634",
+      "kind": "sample",
+      "filename": "leaf_2.jpg",
+      "local_status": "未保留，需使用时显式下载"
+    },
+    "fish_sample": {
+      "url": "https://raw.githubusercontent.com/yohmori/Fish-Detector/199e3109861925e7fae5532d50eaf6121092189c/data/test_video/test_06.mp4",
+      "bytes": 3516402,
+      "sha256": "26ef0ae03650b46e044a44ce5a6f89552ff64278b6d1bee699ac42d9380c1f31",
+      "kind": "sample",
+      "filename": "fish_test06.mp4",
+      "local_status": "未保留，需使用时显式下载"
+    }
+  },
+  "papers": [
+    {
+      "title": "GenYOLO-leaf: a data-centric and open source framework for generalizable leaf instance segmentation across diverse datasets",
+      "authors": [
+        "Aslıhan Yıldırım",
+        "Ramazan Terzi"
+      ],
+      "doi": "10.1007/s00371-025-04351-4",
+      "url": "https://doi.org/10.1007/s00371-025-04351-4",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s00371-025-04351-4.pdf",
+      "publisher": "Springer Nature / The Visual Computer",
+      "publication_year_crossref": 2026,
+      "status": "pdf_fetch_failed",
+      "reason": "Crossref提供题名及CC BY 4.0元数据；公开下载端点未返回有效PDF，未将HTML冒充PDF；未进行机构登录",
+      "supporting_information": false
+    },
+    {
+      "title": "BoT-SORT: Robust Associations Multi-Pedestrian Tracking",
+      "authors": [
+        "Nir Aharon",
+        "Roy Orfaig",
+        "Ben-Zion Bobrovsky"
+      ],
+      "identifier": "arXiv:2206.14651v2",
+      "url": "https://arxiv.org/abs/2206.14651",
+      "download_url": "https://arxiv.org/pdf/2206.14651",
+      "pages": 13,
+      "status": "open_access_downloaded",
+      "local_path": "02_鱼类识别与数量统计/论文与参考资料/BoT_SORT论文.pdf",
+      "bytes": 2800126,
+      "sha256": "4d6c8cdf0ee444dc886b5bc67b56cd11694d74d0e5e047718cd0311a5e5ed9b8",
+      "verification": "PDF文件头、pdfinfo页数和首页标题均核对",
+      "supporting_information": false
+    },
+    {
+      "title": "Abnormal behaviour in rock bream (Oplegnathus fasciatus) detected using deep learning-based image analysis",
+      "doi": "10.47853/FAS.2022.e13",
+      "url": "https://www.e-fas.org/archive/view_article?pid=fas-25-3-151",
+      "download_url": "https://www.e-fas.org/download/download_pdf?pid=fas-25-3-151",
+      "pages": 7,
+      "license": "CC BY-NC 4.0",
+      "status": "open_access_downloaded",
+      "local_path": "03_鱼类异常行为检测/论文与参考资料/鱼类行为参考论文.pdf",
+      "bytes": 579676,
+      "sha256": "9394b3b1393320a67d0eb7ae1d8124de79096c752be44bbeb3061637dcf309e5",
+      "verification": "PDF文件头、pdfinfo页数和首页标题均核对",
+      "supporting_information": false
+    }
+  ],
+  "libraries": {
+    "ultralytics": {
+      "version": "8.4.194",
+      "repository": "https://github.com/ultralytics/ultralytics",
+      "license": "AGPL-3.0",
+      "installed_source": {
+        "trackers/byte_tracker.py": {
+          "package": "ultralytics==8.4.194",
+          "sha256": "7d4a16b926e43c2c9c5a65e250839c6c3eb0c2c81c82f7febb3cbc995dc7d32d"
+        },
+        "trackers/bot_sort.py": {
+          "package": "ultralytics==8.4.194",
+          "sha256": "b157cbc33f75f1132df530f04361824bc39a30d4051ce6df1cd5c388e49b3117"
+        },
+        "trackers/utils/matching.py": {
+          "package": "ultralytics==8.4.194",
+          "sha256": "318bf81030558863a4ec6effea3c9d063a297f299367e379a58b89c24e3f421f"
+        },
+        "engine/model.py": {
+          "package": "ultralytics==8.4.194",
+          "sha256": "ec9cc31ae194037d942c56d33ba1a2768cb2bc607af1d2da1d2f7236d733d6e7"
+        }
+      },
+      "note": "BoT-SORT在库内部继承BYTETracker，保留此必要依赖；不保留独立ByteTrack候选实验"
+    },
+    "opencv": {
+      "version": "5.0.0.93",
+      "repository": "https://github.com/opencv/opencv",
+      "license": "Apache-2.0"
+    }
+  },
+  "repository_licenses": {
+    "GenYOLO-Leaf": "BSD-3-Clause（原记录）；其Ultralytics运行基础为AGPL-3.0",
+    "BoT-SORT_original": "MIT；本项目实际调用Ultralytics实现，适用AGPL-3.0",
+    "Fish-Detector": "原实验未确认明确许可；未复制其源码/权重，正式使用需确认授权或使用自采训练权重"
+  },
+  "local_lap": {
+    "package": "lap",
+    "version": "0.5.12",
+    "filename": "lap-0.5.12-cp311-cp311-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "url": "https://files.pythonhosted.org/packages/7d/d6/97564ef3571cc2a60a6e3ee2f452514b2e549637247cb7de7004e0769864/lap-0.5.12-cp311-cp311-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "sha256": "5270141f97027776ced4b6540d51899ff151d8833b5f93f2428de36c2270a9ed",
+    "repository": "https://github.com/gatagat/lap",
+    "license": "BSD-2-Clause",
+    "retained": "仅__init__.py、lapmod.py、Linux x86_64 CPython3.11扩展和原许可证，测试数据不保留",
+    "files": {
+      "04_公共资源/运行依赖/lap/_lapjv.cpython-311-x86_64-linux-gnu.so": "74493207cd39658f391e7241bcec7e8c8df552130092305d3cc19c56037f5f91",
+      "04_公共资源/运行依赖/lap/__init__.py": "f6f0f9d6b3d1f3801b46fbf675e5f3a1ae5f6c2fdd6c4f587511778f80660132",
+      "04_公共资源/运行依赖/lap/lapmod.py": "3c6d424d7a7f9e2d72668dad9e7cd70320fd2c91ed258330afe02d67f4c22516",
+      "04_公共资源/运行依赖/lap/LICENSE": "01e18c4f2fefeed15afbeece1eb60d5acf0f756fd97baae7eff325961957a8ac"
+    }
+  },
+  "scope": "仅最终三条基线；未复制庞大第三方仓库、未下载模型或测试视频"
+}

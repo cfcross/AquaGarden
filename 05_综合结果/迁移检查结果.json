@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "input_type": "合成数组和检测框，无真实图像推理或异常准确率测试",
+  "checks": [
+    "Python AST 语法检查",
+    "颜色输出局限于叶区；逐叶和空掩膜接口",
+    "实际 Ultralytics BoT-SORT＋合成检测框 → 标准轨迹 → 特征 → 规则",
+    "合成30秒低活动触发；首次无速度不误计时",
+    "缺失目标切断计时，不跨缺失段累计静止",
+    "缺帧重置速度和连续段",
+    "按时间归一化速度：10/20 FPS合成运动一致",
+    "侧视水面门控；拒绝旧ByteTrack输入与单图行为分析"
+  ],
+  "full_pipeline_with_weights": "not_run",
+  "cli_checks": {
+    "01_植物异常检测/算法代码/plant_pipeline.py": "--help passed",
+    "02_鱼类识别与数量统计/算法代码/fish_pipeline.py": "--help passed",
+    "03_鱼类异常行为检测/算法代码/behavior_pipeline.py": "--help passed",
+    "04_公共资源/共享代码/fetch_assets.py": "--help passed"
+  },
+  "asset_listing": "passed，无下载/模型目录",
+  "lap_loaded_from": "/home/ljc/Projects/鱼缸机械臂/04_公共资源/运行依赖/lap/__init__.py",
+  "python_executable": "/home/ljc/miniconda3/envs/uav/bin/python",
+  "current_packages": {
+    "torch": "2.14.0",
+    "ultralytics": "8.4.194",
+    "numpy": "2.4.6",
+    "opencv-python": "5.0.0.93",
+    "matplotlib": "3.11.2",
+    "PyYAML": "6.0.3"
+  },
+  "new_real_inference": "未运行：未下载模型或视频；历史图没有改称迁移后结果",
+  "after_deletion_recheck": {
+    "time": "2026-11-03T08:31:01.658984+00:00",
+    "status": "passed",
+    "working_directory": "/",
+    "checks": [
+      "Python AST 语法检查",
+      "颜色输出局限于叶区；逐叶和空掩膜接口",
+      "实际 Ultralytics BoT-SORT＋合成检测框 → 标准轨迹 → 特征 → 规则",
+      "合成30秒低活动触发；首次无速度不误计时",
+      "缺失目标切断计时，不跨缺失段累计静止",
+      "缺帧重置速度和连续段",
+      "按时间归一化速度：10/20 FPS合成运动一致",
+      "侧视水面门控；拒绝旧ByteTrack输入与单图行为分析"
+    ],
+    "cli_help_entries": 4,
+    "default_fetch_list": "passed; no download"
+  },
+  "final_filesystem_audit": {
+    "time": "2026-11-03T08:32:33.423128+00:00",
+    "status": "passed",
+    "final_file_count": 42,
+    "python_files": 10,
+    "preserved_pngs": 5,
+    "verified_pdfs": 2,
+    "new_model_weights": 0,
+    "broken_markdown_links": [],
+    "duplicate_file_contents": [],
+    "old_algorithm_roots_remaining": [],
+    "empty_directories": [],
+    "temporary_files_remaining": [],
+    "preserved_images": [
+      {
+        "path": "01_植物异常检测/实测结果/叶片实例分割.png",
+        "width": 1800,
+        "height": 1680,
+        "sha256": "7d8b335c946b4920d0d70bfdb6ff6c01477a6cd80c9f8f1d19ff4dc5c1d60fc8"
+      },
+      {
+        "path": "01_植物异常检测/实测结果/颜色规则与叶片掩膜对照.png",
+        "width": 1800,
+        "height": 1680,
+        "sha256": "4d26e0dfddc1bb124b48cc2dd272b39bc7c8425da281add1a5f3183dd4f09773"
+      },
+      {
+        "path": "02_鱼类识别与数量统计/实测结果/公开鱼类权重原始对照.png",
+        "width": 2160,
+        "height": 1320,
+        "sha256": "512fbd6f6006423dd77bd1f46ddbf7b57cb5a89d9f899b2d237ebcbb077a2937"
+      },
+      {
+        "path": "02_鱼类识别与数量统计/实测结果/BoT_SORT目标与轨迹.png",
+        "width": 1920,
+        "height": 1200,
+        "sha256": "2796c43a956e2517f50c9050c0996a68bfb732ea0e916e10733bbe6696bc79e7"
+      },
+      {
+        "path": "03_鱼类异常行为检测/实测结果/历史时间规则_ByteTrack输入.png",
+        "width": 1690,
+        "height": 1040,
+        "sha256": "19488efdfd957ea7f6d0fd585c98c823240d0aaeb8a2c89a498449eb302ae224"
+      }
+    ],
+    "removed_task_temporary_directories": {
+      "临时整理工作区_20261103": {
+        "files": 25,
+        "bytes": 5843915
+      },
+      "运行工作区": {
+        "files": 1,
+        "bytes": 474
+      }
+    }
+  }
+}

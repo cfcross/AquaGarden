@@ -1,0 +1,23 @@
+{
+  "evidence_kind": "历史公开鱼缸样例，YOLOv8n + ByteTrack + 规则；绝非新BoT-SORT链路实测",
+  "source": {
+    "name": "fish_test06.mp4",
+    "frames": 326,
+    "fps": 30.0,
+    "width": 1270,
+    "height": 720
+  },
+  "tracking_frames": 180,
+  "color_rules": {
+    "longest_track": "85_0",
+    "usable_feature_windows": 104,
+    "candidate_frames": 0,
+    "max_stationary_seconds": 0.13333333333333333,
+    "camera_motion_compensated": false
+  },
+  "longest_contiguous_segment_s": 5.233333333333333,
+  "long_immobility_threshold_seconds": 30,
+  "surface_rule": "未启用，未验证异常上浮或水面停留",
+  "limitations": "相机移动；无异常真值；6秒短片无法检验30秒静止",
+  "new_pipeline_status": "BoT-SORT接口迁移和合成输入检查完成；未用视频/权重重跑"
+}

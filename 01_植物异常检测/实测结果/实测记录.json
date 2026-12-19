@@ -1,0 +1,114 @@
+{
+  "evidence_kind": "2026-11-03公开样例历史实测，非迁移后重新运行，非自采数据",
+  "GenYOLO_Leaf_nano": {
+    "classes": {
+      "0": "Leaf"
+    },
+    "predictions": [
+      {
+        "n": 18,
+        "labels": [
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf"
+        ]
+      },
+      {
+        "n": 12,
+        "labels": [
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf"
+        ]
+      },
+      {
+        "n": 11,
+        "labels": [
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf",
+          "Leaf"
+        ]
+      }
+    ],
+    "gpu": {
+      "mean_ms": 5.699988599940298,
+      "median_ms": 5.628723499967236,
+      "p95_ms": 6.218682149892629,
+      "iterations": 20,
+      "peak_allocated_MiB": 165.5966796875
+    },
+    "cpu_x86_4threads": {
+      "mean_ms": 56.020562500043525,
+      "median_ms": 60.76540300000488,
+      "p95_ms": 67.77475220005726,
+      "iterations": 10,
+      "peak_allocated_MiB": null
+    }
+  },
+  "HSV_Lab": [
+    {
+      "image": 0,
+      "ratio": 0.06578716881979417,
+      "rule_ms": 101.61916300012308,
+      "roi_pixels": 365360
+    },
+    {
+      "image": 1,
+      "ratio": 0.06278065849131022,
+      "rule_ms": 20.745170999816764,
+      "roi_pixels": 276359
+    },
+    {
+      "image": 2,
+      "ratio": 0.10465650512200417,
+      "rule_ms": 4.417895999722532,
+      "roi_pixels": 198067
+    }
+  ],
+  "color_ratio_definition": "原始统计：合并叶片区域内黄色或棕色候选像素比例；不是逐叶患病比例",
+  "benchmark_protocol": {
+    "imgsz": [
+      640,
+      640
+    ],
+    "batch": 1,
+    "FP32": true,
+    "warmup": 3,
+    "gpu_repeats": 20,
+    "cpu_repeats": 10,
+    "gpu_synchronize": true,
+    "scope": "predict()包含预处理/推理/NMS/掩膜，不含解码、绘图、加载；GPU峰值含保留张量，不是完整显存"
+  }
+}

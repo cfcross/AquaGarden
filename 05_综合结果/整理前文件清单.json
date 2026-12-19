@@ -1,0 +1,653 @@
+{
+  "generated_at": "2026-11-03T14:59:21.278750",
+  "scope": "/home/ljc/Projects/鱼缸机械臂",
+  "files": [
+    {
+      "path": "00_项目总览/交付检查.md",
+      "bytes": 738,
+      "sha256": "2a0abcc43a458025b8aecaedb77faf649cd803f630a92a2a923b5468a3b26005",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "00_项目总览/算法实验索引.md",
+      "bytes": 5176,
+      "sha256": "1a1090a082220bee616bf758743a0747728b1aac91b8ba1db387dc330d31f820",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "00_项目总览/项目说明.md",
+      "bytes": 1144,
+      "sha256": "56ca6cb32bde3dba3576a37d92ae0baf29670c145edaeb6a465323a1d7ca4e57",
+      "action": "重写为三基线文档",
+      "destination": null,
+      "completed_action": "原路径保留并重写三方向项目说明"
+    },
+    {
+      "path": "01_植物异常检测算法/01_GenYOLO_叶片分割/复现.py",
+      "bytes": 286,
+      "sha256": "c0efcac9964cf549fb187cbcb2db9ec0f9e79e8c35c224a7c6655b6e901e5ecc",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "01_植物异常检测算法/01_GenYOLO_叶片分割/最终可视化/叶片实例分割.png",
+      "bytes": 2294597,
+      "sha256": "7d8b335c946b4920d0d70bfdb6ff6c01477a6cd80c9f8f1d19ff4dc5c1d60fc8",
+      "action": "迁移原始实测图",
+      "destination": "01_植物异常检测/实测结果/叶片实例分割.png",
+      "completed_action": "已迁移原图并删除旧路径",
+      "deleted_old_path": true
+    },
+    {
+      "path": "01_植物异常检测算法/01_GenYOLO_叶片分割/算法说明.md",
+      "bytes": 1537,
+      "sha256": "7360d7bdb600cb707aef2729fd35224f8cafe4206d48eac9ff4df03ba485a71d",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "01_植物异常检测算法/02_YOLO11_实例分割/复现.py",
+      "bytes": 286,
+      "sha256": "c0efcac9964cf549fb187cbcb2db9ec0f9e79e8c35c224a7c6655b6e901e5ecc",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "01_植物异常检测算法/02_YOLO11_实例分割/最终可视化/通用分割权重对照.png",
+      "bytes": 1727892,
+      "sha256": "12c2a5ffaf4fd15e188fb2eac016ac3fe097a47e2535b22a55c480eb079af7cd",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "01_植物异常检测算法/02_YOLO11_实例分割/算法说明.md",
+      "bytes": 1487,
+      "sha256": "4d2da8823626ec1f7465b18d6b7e61201f976df69c4de16e6d8d4d6dc5e0d2fd",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "01_植物异常检测算法/03_OpenCV_颜色异常检测/复现.py",
+      "bytes": 286,
+      "sha256": "c0efcac9964cf549fb187cbcb2db9ec0f9e79e8c35c224a7c6655b6e901e5ecc",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "01_植物异常检测算法/03_OpenCV_颜色异常检测/最终可视化/颜色规则与叶片掩膜对照.png",
+      "bytes": 2481173,
+      "sha256": "4d26e0dfddc1bb124b48cc2dd272b39bc7c8425da281add1a5f3183dd4f09773",
+      "action": "迁移原始实测图",
+      "destination": "01_植物异常检测/实测结果/颜色规则与叶片掩膜对照.png",
+      "completed_action": "已迁移原图并删除旧路径",
+      "deleted_old_path": true
+    },
+    {
+      "path": "01_植物异常检测算法/03_OpenCV_颜色异常检测/算法说明.md",
+      "bytes": 1569,
+      "sha256": "2e52695f05177cf1f6cecd623ad155690312ca741317ab62272340ec36b50e1d",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "01_植物异常检测算法/04_YOLO_多类别异常检测/复现.py",
+      "bytes": 286,
+      "sha256": "c0efcac9964cf549fb187cbcb2db9ec0f9e79e8c35c224a7c6655b6e901e5ecc",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "01_植物异常检测算法/04_YOLO_多类别异常检测/最终可视化/通用检测权重对照.png",
+      "bytes": 2393584,
+      "sha256": "717f344afa1189af395939323a1fea47aeadcb2c03851923c0a847875840ba7c",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "01_植物异常检测算法/04_YOLO_多类别异常检测/算法说明.md",
+      "bytes": 1606,
+      "sha256": "0ec49503a5c365790e4aeca8be95939d8500c6381b5b117ea7bdcac793af9caa",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "01_植物异常检测算法/05_叶柄与裁剪点定位/算法说明.md",
+      "bytes": 1278,
+      "sha256": "e98bce926532b294af4c86662cce450418cad922dd145a2efaa964e392acd240",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "02_鱼类识别与跟踪算法/01_YOLO_鱼类检测/复现.py",
+      "bytes": 284,
+      "sha256": "3d898c3a4b751405a2d00f5983ae5120fd9bb0697fa1ec6521e9a13906c0914d",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "02_鱼类识别与跟踪算法/01_YOLO_鱼类检测/最终可视化/鱼类专用与通用权重对比.png",
+      "bytes": 3926731,
+      "sha256": "512fbd6f6006423dd77bd1f46ddbf7b57cb5a89d9f899b2d237ebcbb077a2937",
+      "action": "迁移原始实测图",
+      "destination": "02_鱼类识别与数量统计/实测结果/公开鱼类权重原始对照.png",
+      "completed_action": "已迁移原图并删除旧路径",
+      "deleted_old_path": true
+    },
+    {
+      "path": "02_鱼类识别与跟踪算法/01_YOLO_鱼类检测/算法说明.md",
+      "bytes": 1657,
+      "sha256": "cc214d39264838aabb6e39cce969ea821908fc019393f8de54530d23df318631",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "02_鱼类识别与跟踪算法/02_ByteTrack_目标跟踪/复现.py",
+      "bytes": 284,
+      "sha256": "3d898c3a4b751405a2d00f5983ae5120fd9bb0697fa1ec6521e9a13906c0914d",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "02_鱼类识别与跟踪算法/02_ByteTrack_目标跟踪/最终可视化/计数与轨迹碎片对比.png",
+      "bytes": 184137,
+      "sha256": "ec0ace3c7ad54b973043199fd45bf44e36feec469ea4ff30c9de56512b7efd46",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "02_鱼类识别与跟踪算法/02_ByteTrack_目标跟踪/最终可视化/鱼缸目标ID与轨迹.png",
+      "bytes": 3049731,
+      "sha256": "0b749aa420beaeb7f3a71bc4a09f43b7ad6880a859907de34d1d683a904015fd",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "02_鱼类识别与跟踪算法/02_ByteTrack_目标跟踪/算法说明.md",
+      "bytes": 1724,
+      "sha256": "a7ae7dfbda6165bdb7840d7dbacb4628008e6943b7526384ad65c7d19107842c",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "02_鱼类识别与跟踪算法/03_BoT_SORT_目标跟踪/复现.py",
+      "bytes": 284,
+      "sha256": "3d898c3a4b751405a2d00f5983ae5120fd9bb0697fa1ec6521e9a13906c0914d",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "02_鱼类识别与跟踪算法/03_BoT_SORT_目标跟踪/最终可视化/固定俯视跟踪对照.png",
+      "bytes": 130660,
+      "sha256": "d186fb2db5ca792a832064afc3b4c4e1fb13d0a700ebad674e9b880018a4e1fd",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "02_鱼类识别与跟踪算法/03_BoT_SORT_目标跟踪/最终可视化/鱼缸目标ID与轨迹.png",
+      "bytes": 3051753,
+      "sha256": "2796c43a956e2517f50c9050c0996a68bfb732ea0e916e10733bbe6696bc79e7",
+      "action": "迁移原始实测图",
+      "destination": "02_鱼类识别与数量统计/实测结果/BoT_SORT目标与轨迹.png",
+      "completed_action": "已迁移原图并删除旧路径",
+      "deleted_old_path": true
+    },
+    {
+      "path": "02_鱼类识别与跟踪算法/03_BoT_SORT_目标跟踪/算法说明.md",
+      "bytes": 1792,
+      "sha256": "0e19d59d21dd19fe02e0adcf1c38301286f1ec6f21050238484ed8e322affbe2",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "02_鱼类识别与跟踪算法/04_idtracker_个体跟踪/复现.py",
+      "bytes": 289,
+      "sha256": "8068e070f4a411d4383f0bc6559e912ea5f0a660064a29faa96be362074cc0da",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "02_鱼类识别与跟踪算法/04_idtracker_个体跟踪/最终可视化/个体身份轨迹实测.png",
+      "bytes": 342796,
+      "sha256": "e7f64b59591493bd27bb84aef668cea0ca61d8eecd1693d8c8880ac394dedf8f",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "02_鱼类识别与跟踪算法/04_idtracker_个体跟踪/算法说明.md",
+      "bytes": 1640,
+      "sha256": "58527d167920348efe3a9679e59f7b843b582b6285975c23bb70b0c728013cf2",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "03_鱼类异常行为检测算法/01_轨迹规则异常检测/复现.py",
+      "bytes": 291,
+      "sha256": "16206272c779ea29bcd7283215052d5d4ddde87b31edb7e8025e27e605365a2b",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "03_鱼类异常行为检测算法/01_轨迹规则异常检测/最终可视化/轨迹速度转向与低活动.png",
+      "bytes": 259255,
+      "sha256": "7eea348b7e1bd5e97d1ed94c8b77dab676129912b17ead352a2fc01c48d09a5e",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "03_鱼类异常行为检测算法/01_轨迹规则异常检测/最终可视化/鱼缸YOLO跟踪与时间规则.png",
+      "bytes": 542019,
+      "sha256": "19488efdfd957ea7f6d0fd585c98c823240d0aaeb8a2c89a498449eb302ae224",
+      "action": "迁移原始实测图",
+      "destination": "03_鱼类异常行为检测/实测结果/历史时间规则_ByteTrack输入.png",
+      "completed_action": "已迁移原图并删除旧路径",
+      "deleted_old_path": true
+    },
+    {
+      "path": "03_鱼类异常行为检测算法/01_轨迹规则异常检测/算法说明.md",
+      "bytes": 1881,
+      "sha256": "8d0c299259cde9c3c4baa1974f2371f88322aae64082b5192270ae3c18d96879",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "03_鱼类异常行为检测算法/02_IsolationForest_异常检测/复现.py",
+      "bytes": 286,
+      "sha256": "3eb8685d82195be27511add4bebae8f2e2d44cdf6256dfd4839f5f728b985cf5",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "03_鱼类异常行为检测算法/02_IsolationForest_异常检测/最终可视化/正常参考偏离评分.png",
+      "bytes": 110256,
+      "sha256": "7cc74d030d5fbd132954211e0ab6f20e02421d0a29e75a25657da2a929076c5d",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "03_鱼类异常行为检测算法/02_IsolationForest_异常检测/算法说明.md",
+      "bytes": 1644,
+      "sha256": "2f8d524938368b114691024fc7ac6945fd3fa7ee41eda335f5f0274589dfebe0",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "03_鱼类异常行为检测算法/03_鱼体姿态与关键点检测/最终可视化/几何主轴辅助实验_非姿态模型.png",
+      "bytes": 153340,
+      "sha256": "34cbd4b3c2d8dbc75808b196f2df25338ee75a6654b7a7d4d4283c8fdd80129e",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "03_鱼类异常行为检测算法/03_鱼体姿态与关键点检测/算法说明.md",
+      "bytes": 1771,
+      "sha256": "d12a110cd73179cc51c27ab2f1b5bc095a0c20f5c6a8b14617c281f82f59722a",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "03_鱼类异常行为检测算法/03_鱼体姿态与关键点检测/辅助实验复现.py",
+      "bytes": 286,
+      "sha256": "3eb8685d82195be27511add4bebae8f2e2d44cdf6256dfd4839f5f728b985cf5",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "03_鱼类异常行为检测算法/04_OpenCV_光流分析/复现.py",
+      "bytes": 286,
+      "sha256": "3eb8685d82195be27511add4bebae8f2e2d44cdf6256dfd4839f5f728b985cf5",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "03_鱼类异常行为检测算法/04_OpenCV_光流分析/最终可视化/光流与活动曲线.png",
+      "bytes": 343223,
+      "sha256": "575fc2e713a09631495cce7dc2dc86365af34836896f01e510a362af1c44f792",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "03_鱼类异常行为检测算法/04_OpenCV_光流分析/算法说明.md",
+      "bytes": 1591,
+      "sha256": "63af2e4eef53e966adb5291aec162592269bcd3d71116d2fb66d0547f6a9df19",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "03_鱼类异常行为检测算法/05_LSTM与TranAD_时序异常检测/LICENSE_TranAD",
+      "bytes": 1521,
+      "sha256": "4389d205c769d6edf92105fe2f4ac8cb8b8feabcef7baa359136dd3eec79cf12",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "03_鱼类异常行为检测算法/05_LSTM与TranAD_时序异常检测/probe.py",
+      "bytes": 2418,
+      "sha256": "0963faa46d7c81e99bd8d2a19895a278bde4134e91dca3aba6b6d59b613bdbe6",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "03_鱼类异常行为检测算法/05_LSTM与TranAD_时序异常检测/tranad_compat.py",
+      "bytes": 4492,
+      "sha256": "75cc75331cb5793a8da06e30d12301b54a2a0ee8e21a0ad75d4b146ba397113e",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "03_鱼类异常行为检测算法/05_LSTM与TranAD_时序异常检测/算法说明.md",
+      "bytes": 1513,
+      "sha256": "7a41e87ae1c8a6a91486c2fac5be3d0ecfc0aa51771f72ef3d084d16942c753f",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "04_公共工具/common.py",
+      "bytes": 2063,
+      "sha256": "31b8fef7332ac69d812f3580e733334b03ac7ca5ffa64715ab2c8db5e1260cd4",
+      "action": "提取必要实现并替换，删除混合旧脚本",
+      "destination": null,
+      "extracted_or_replaced_by": [
+        "04_公共资源/共享代码/baseline_common.py"
+      ],
+      "completed_action": "已提取必要内容后删除旧文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "04_公共工具/idtracker实测记录.json",
+      "bytes": 652,
+      "sha256": "65e4f65e9d1aa312ac34d46c241c98c87a9274c0b166cfecd12d2d87f5cc2bd3",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "04_公共工具/prepare_assets.py",
+      "bytes": 3445,
+      "sha256": "98a7e4119e4add1855fee26de0f31090dd32b2e2f0cd8060712b8e3f0887f012",
+      "action": "提取必要实现并替换，删除混合旧脚本",
+      "destination": null,
+      "extracted_or_replaced_by": [
+        "04_公共资源/共享代码/fetch_assets.py"
+      ],
+      "completed_action": "已提取必要内容后删除旧文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "04_公共工具/run_color_rules.py",
+      "bytes": 2638,
+      "sha256": "3a6206f2580d832144d5ba0cd98dfea214a15cec58da0904f056d00e77671c72",
+      "action": "提取必要实现并替换，删除混合旧脚本",
+      "destination": null,
+      "extracted_or_replaced_by": [
+        "01_植物异常检测/算法代码/plant_pipeline.py",
+        "03_鱼类异常行为检测/算法代码/trajectory_features.py",
+        "03_鱼类异常行为检测/算法代码/behavior_rules.py"
+      ],
+      "completed_action": "已提取必要内容后删除旧文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "04_公共工具/run_fish.py",
+      "bytes": 6251,
+      "sha256": "b148aaa22be4d4108754fc6f60dab8b5cb279a36221f2426178260acc5b306d0",
+      "action": "提取必要实现并替换，删除混合旧脚本",
+      "destination": null,
+      "extracted_or_replaced_by": [
+        "02_鱼类识别与数量统计/算法代码/fish_pipeline.py",
+        "02_鱼类识别与数量统计/模型配置/botsort.yaml"
+      ],
+      "completed_action": "已提取必要内容后删除旧文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "04_公共工具/run_idtracker.py",
+      "bytes": 4218,
+      "sha256": "422ffdb118e3670225dd3cf8d46ef5f0d706c6dcb078176ddf46a60b5963d37f",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "04_公共工具/run_motion.py",
+      "bytes": 13822,
+      "sha256": "160bce352481dc2182120f6532395df40961d6aec2324c447a32821090f28434",
+      "action": "提取必要实现并替换，删除混合旧脚本",
+      "destination": null,
+      "extracted_or_replaced_by": [
+        "03_鱼类异常行为检测/算法代码/trajectory_features.py",
+        "03_鱼类异常行为检测/算法代码/behavior_rules.py"
+      ],
+      "completed_action": "已提取必要内容后删除旧文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "04_公共工具/run_plants.py",
+      "bytes": 5828,
+      "sha256": "59859ad9a51c4bf87fe517920eac533ea62ff054f21a1641440d2afc33d69101",
+      "action": "提取必要实现并替换，删除混合旧脚本",
+      "destination": null,
+      "extracted_or_replaced_by": [
+        "01_植物异常检测/算法代码/plant_pipeline.py"
+      ],
+      "completed_action": "已提取必要内容后删除旧文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "04_公共工具/setup_optional_deps.py",
+      "bytes": 648,
+      "sha256": "3e6be99cafef042e1646949dad28bb80a629565b4057c5630d290fc37c82e5fe",
+      "action": "提取必要实现并替换，删除混合旧脚本",
+      "destination": null,
+      "extracted_or_replaced_by": [
+        "04_公共资源/requirements.txt",
+        "04_公共资源/运行依赖/lap/__init__.py"
+      ],
+      "completed_action": "已提取必要内容后删除旧文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "04_公共工具/复现说明.md",
+      "bytes": 3186,
+      "sha256": "e99b3e9fcfa1e743ad818d77a13d8e3e5d3e53c78ed850263b67ee5bf590f2b1",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "04_公共工具/时序模型接口记录.json",
+      "bytes": 708,
+      "sha256": "3cbca9d63a919eface0a5f15fd9eeeb4ec744401d63c52b85086a4da482ef125",
+      "action": "删除：淘汰候选或旧布局文档",
+      "destination": null,
+      "completed_action": "已删除旧候选或重复布局文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "04_公共工具/来源与版本.json",
+      "bytes": 14470,
+      "sha256": "11cba28c3a50f5eed485131b273962c3dea4ac8ba9b5d2e5704d225d73563953",
+      "action": "筛选基线相关元数据并迁移",
+      "destination": null,
+      "extracted_or_replaced_by": [
+        "04_公共资源/来源与版本.json"
+      ],
+      "completed_action": "已提取必要内容后删除旧文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "04_公共工具/植物实测记录.json",
+      "bytes": 8809,
+      "sha256": "248817deee83a717d1aa1d0ce422584c90dd95828c90d23cc94a20bf3ac24406",
+      "action": "筛选基线相关元数据并迁移",
+      "destination": null,
+      "extracted_or_replaced_by": [
+        "01_植物异常检测/实测结果/实测记录.json"
+      ],
+      "completed_action": "已提取必要内容后删除旧文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "04_公共工具/行为实测记录.json",
+      "bytes": 2576,
+      "sha256": "026121556c4b69e6cfdef4c0c9807c45f69287b079ed519cb28b2b28bca44b19",
+      "action": "筛选基线相关元数据并迁移",
+      "destination": null,
+      "extracted_or_replaced_by": [
+        "03_鱼类异常行为检测/实测结果/历史规则实测记录.json"
+      ],
+      "completed_action": "已提取必要内容后删除旧文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "04_公共工具/鱼类实测记录.json",
+      "bytes": 8093,
+      "sha256": "018ca8d3402c918ccea51ad849a7e548e1fef47f4af9fb62e350950cd8a46d91",
+      "action": "筛选基线相关元数据并迁移",
+      "destination": null,
+      "extracted_or_replaced_by": [
+        "02_鱼类识别与数量统计/实测结果/实测记录.json"
+      ],
+      "completed_action": "已提取必要内容后删除旧文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "05_最终评估与基线推荐/最终算法基线推荐.md",
+      "bytes": 5183,
+      "sha256": "00c65389a27e8ab4b641af8032a8019da9acc7f62204db39eb152e14f901a699",
+      "action": "重写为三基线文档",
+      "destination": null,
+      "extracted_or_replaced_by": [
+        "05_综合结果/最终算法基线.md"
+      ],
+      "completed_action": "已提取必要内容后删除旧文件",
+      "deleted_old_path": true
+    },
+    {
+      "path": "05_最终评估与基线推荐/视觉算法实测评估报告.md",
+      "bytes": 16484,
+      "sha256": "a076b43d417eef9d47254618b813e6c889042b60b21322256cb77a7bf57dc25b",
+      "action": "重写为三基线文档",
+      "destination": null,
+      "extracted_or_replaced_by": [
+        "05_综合结果/最终算法基线.md",
+        "01_植物异常检测/实测结果/结果说明.md",
+        "02_鱼类识别与数量统计/实测结果/结果说明.md",
+        "03_鱼类异常行为检测/实测结果/结果说明.md"
+      ],
+      "completed_action": "已提取必要内容后删除旧文件",
+      "deleted_old_path": true
+    }
+  ],
+  "predelete_verification": {
+    "old_files_unchanged": 63,
+    "migrated_png_sha256_matches": 5,
+    "time": "2026-11-03T08:30:25.745259+00:00"
+  },
+  "completed_at": "2026-11-03T08:30:25.754024+00:00",
+  "result": {
+    "old_paths_removed": 63,
+    "old_overview_rewritten_in_place": 1,
+    "migrated_original_pngs": 5,
+    "discarded_old_pngs": 10,
+    "removed_empty_old_directories": 31,
+    "unlisted_files_deleted": 0
+  },
+  "cleanup_completed_at": "2026-11-03T08:32:33.423128+00:00",
+  "task_temporary_cleanup": {
+    "临时整理工作区_20261103": {
+      "files": 25,
+      "bytes": 5843915
+    },
+    "运行工作区": {
+      "files": 1,
+      "bytes": 474
+    }
+  }
+}

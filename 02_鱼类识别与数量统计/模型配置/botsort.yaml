@@ -1,0 +1,14 @@
+# 本项目独立配置，参数保持原公开样例实验设置。
+# 使用 Ultralytics 8.4.194 实现（AGPL-3.0）；不复制第三方实现源码。
+tracker_type: botsort
+track_high_thresh: 0.25
+track_low_thresh: 0.1
+new_track_thresh: 0.25
+track_buffer: 30
+match_thresh: 0.8
+fuse_score: true
+gmc_method: none
+proximity_thresh: 0.5
+appearance_thresh: 0.8
+with_reid: false
+model: auto

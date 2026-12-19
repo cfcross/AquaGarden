@@ -1,0 +1,12 @@
+{
+  "status": "探索性配置，未以本项目正常/异常真值校准",
+  "window_s": 1.0,
+  "smoothing_s": 0.134,
+  "low_speed_widths_per_s": 0.005,
+  "immobility_s": 30.0,
+  "turn_deg_per_s": 900.0,
+  "turn_window_fraction": 0.5,
+  "side_view": false,
+  "surface_roi": null,
+  "surface_dwell_s": 10.0
+}

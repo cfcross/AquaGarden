@@ -1,0 +1,11 @@
+# 复用现有uav环境；不要直接运行整表升级GPU依赖。
+# 历史实测版本如下，PyTorch需选择匹配GPU的官方构建。
+torch==2.14.0
+torchvision==0.29.1
+ultralytics==8.4.194
+numpy==2.4.6
+opencv-python==5.0.0.93
+scipy==1.17.1
+matplotlib==3.11.2
+PyYAML==6.0.3
+lap==0.5.12

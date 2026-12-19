@@ -1,0 +1,145 @@
+{
+  "evidence_kind": "2026-11-03公开样例历史实测，非自采模型验证",
+  "input": {
+    "name": "fish_test06.mp4",
+    "frames": 326,
+    "fps": 30.0,
+    "width": 1270,
+    "height": 720
+  },
+  "tracking_interval": [
+    0,
+    180
+  ],
+  "tracker_config": {
+    "track_high_thresh": 0.25,
+    "track_low_thresh": 0.1,
+    "new_track_thresh": 0.25,
+    "track_buffer": 30,
+    "match_thresh": 0.8,
+    "fuse_score": true,
+    "gmc_method": "none",
+    "proximity_thresh": 0.5,
+    "appearance_thresh": 0.8,
+    "with_reid": false,
+    "model": "auto"
+  },
+  "fish_yolov8n": {
+    "classes": {
+      "0": "Neon tetra",
+      "1": "Siamese Flying Fox",
+      "2": "Ember Tetra",
+      "3": "African Lampeye",
+      "4": "Rummy Nose Tetra"
+    },
+    "gpu": {
+      "mean_ms": 4.566807449964472,
+      "median_ms": 4.498559000239766,
+      "p95_ms": 5.291679099764225,
+      "iterations": 20,
+      "peak_allocated_MiB": 64.412109375
+    },
+    "predictions": [
+      {
+        "frame": 0,
+        "n": 18,
+        "labels": [
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Rummy Nose Tetra",
+          "Neon tetra",
+          "Ember Tetra",
+          "Neon tetra"
+        ]
+      },
+      {
+        "frame": 100,
+        "n": 20,
+        "labels": [
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Rummy Nose Tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Rummy Nose Tetra"
+        ]
+      },
+      {
+        "frame": 300,
+        "n": 26,
+        "labels": [
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra",
+          "Siamese Flying Fox",
+          "Neon tetra",
+          "Neon tetra",
+          "Neon tetra"
+        ]
+      }
+    ],
+    "cpu_x86_4threads": {
+      "mean_ms": 48.48804689991084,
+      "median_ms": 48.22025749990644,
+      "p95_ms": 50.56684105002205,
+      "iterations": 10,
+      "peak_allocated_MiB": null
+    }
+  },
+  "BoT-SORT": {
+    "unique_track_ids": 118,
+    "visible_count_min": 12,
+    "visible_count_max": 29,
+    "visible_count_median": 19.0,
+    "association_median_ms": 1.2158149993410916,
+    "association_p95_ms": 1.5434762002769273
+  },
+  "frame_count_note": "旧报告写容器330帧，解码记录326帧；此处保留实际解码记录，跟踪使用前180帧",
+  "count_definition": "检测框数为预测输出；当前轨迹数为可见数量估计；累计输出ID并非鱼数或换ID真值",
+  "timing_scope": "YOLO：640x640 FP32 batch1 predict()、预热3次/GPU20次；BoT-SORT仅关联阶段；不含解码/绘图；非树莓派实测"
+}
